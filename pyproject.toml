@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="essentia-skopos-radar"
+version="1.0.0"
+description="Daily bilingual discovery radar for new AI repositories"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+[project.scripts]
+skopos="skopos.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
